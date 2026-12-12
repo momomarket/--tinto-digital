@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TINTO DIGITAL, agence de création de sites internet à Abidjan, Côte d'Ivoire.">
+
+    <title>TINTO DIGITAL | Création de sites internet</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="header">
+    <div class="container navbar">
+
+        <a href="#accueil" class="logo">
+            TINTO <span>DIGITAL</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#agence">Notre agence</a>
+            <a href="#services">Nos services</a>
+            <a href="#offres">Nos offres</a>
+            <a href="#methode">Notre méthode</a>
+            <a href="#contact">Contact</a>
+
+            <a href="#contact" class="btn-header">
+                Démarrer un projet
+            </a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<main>
+
+<!-- ACCUEIL -->
+
+<section class="hero" id="accueil">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                TINTO DIGITAL — AGENCE WEB
+            </span>
+
+            <h1>
+                Création de sites internet professionnels à Abidjan
+            </h1>
+
+            <p>
+                Nous créons des sites internet modernes, rapides
+                et adaptés aux téléphones pour aider les entreprises
+                et les entrepreneurs à développer leur activité.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#offres" class="btn-primary">
+                    Choisir mon offre
+                </a>
+
+                <a href="#contact" class="btn-secondary">
+                    Demander un devis
+                </a>
+            </div>
+
+            <div class="hero-note">
+                Votre présence digitale commence ici.
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="visual-card">
+                <div class="visual-top">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="visual-screen">
+                    <div class="visual-line"></div>
+                    <div class="visual-title"></div>
+                    <div class="visual-text"></div>
+                    <div class="visual-button"></div>
+                    <div class="visual-boxes">
+                        <div></div>
+                        <div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-card">
+                <strong>100 %</strong>
+                <span>Adapté au mobile</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRESENTATION -->
+
+<section class="introduction section" id="agence">
+
+    <div class="container">
+
+        <span class="section-label">QUI SOMMES-NOUS ?</span>
+
+        <h2>
+            Votre partenaire pour réussir votre transformation digitale
+        </h2>
+
+        <p>
+            TINTO DIGITAL est une agence digitale spécialisée dans
+            la conception de sites internet et de solutions numériques.
+            Nous accompagnons les entrepreneurs, commerçants et entreprises
+            dans la création de leur présence en ligne.
+        </p>
+
+        <p>
+            Notre objectif est de proposer des solutions professionnelles,
+            accessibles et adaptées aux besoins de chaque client.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TYPES DE SITES -->
+
+<section class="services section" id="services">
+
+    <div class="container">
+
+        <span class="section-label">NOS EXPERTISES</span>
+
+        <h2>Les sites internet que nous créons</h2>
+
+        <p class="section-description">
+            Des solutions web adaptées à votre activité et à vos objectifs.
+        </p>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <span class="service-number">01</span>
+                <h3>Site One Page</h3>
+                <p>
+                    Une page complète pour présenter votre activité,
+                    vos produits ou vos services.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">02</span>
+                <h3>Site vitrine</h3>
+                <p>
+                    Un site professionnel pour présenter votre entreprise
+                    et attirer de nouveaux clients.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">03</span>
+                <h3>Site institutionnel</h3>
+                <p>
+                    Une plateforme complète pour les organisations,
+                    institutions et grandes entreprises.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">04</span>
+                <h3>Site e-commerce</h3>
+                <p>
+                    Une boutique en ligne pour présenter vos produits,
+                    gérer les commandes et vendre.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">05</span>
+                <h3>Refonte de site</h3>
+                <p>
+                    Modernisation de votre site internet pour améliorer
+                    son apparence et ses performances.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">06</span>
+                <h3>Maintenance web</h3>
+                <p>
+                    Mise à jour, sécurité, sauvegarde et suivi
+                    de votre site internet.
+                </p>
+                <a href="#contact">En savoir plus →</a>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- OFFRES -->
+
+<section class="offers section" id="offres">
+
+    <div class="container">
+
+        <span class="section-label">NOS OFFRES</span>
+
+        <h2>Choisissez la solution adaptée à votre projet</h2>
+
+        <p class="section-description">
+            Des formules pensées pour accompagner votre développement.
+        </p>
+
+        <div class="offers-grid">
+
+            <article class="offer-card">
+
+                <span class="offer-name">BASIQUE</span>
+
+                <h3>Site One Page</h3>
+
+                <div class="price">
+                    Sur devis
+                </div>
+
+                <p>
+                    Une solution simple pour démarrer votre présence en ligne.
+                </p>
+
+                <ul>
+                    <li>Une page professionnelle</li>
+                    <li>Design personnalisé</li>
+                    <li>Adaptation mobile</li>
+                    <li>Formulaire de contact</li>
+                    <li>Liens réseaux sociaux</li>
+                </ul>
+
+                <a href="#contact" class="offer-button">
+                    Demander un devis
+                </a>
+
+            </article>
+
+
+            <article class="offer-card featured">
+
+                <span class="offer-badge">POPULAIRE</span>
+
+                <span class="offer-name">NORMALE</span>
+
+                <h3>Site vitrine</h3>
+
+                <div class="price">
+                    Sur devis
+                </div>
+
+                <p>
+                    Une présence complète pour développer votre entreprise.
+                </p>
+
+                <ul>
+                    <li>Jusqu'à 5 pages</li>
+                    <li>Design personnalisé</li>
+                    <li>Adaptation mobile</li>
+                    <li>Formulaire de contact</li>
+                    <li>Référencement de base</li>
+                    <li>Accompagnement</li>
+                </ul>
+
+                <a href="#contact" class="offer-button">
+                    Demander un devis
+                </a>
+
+            </article>
+
+
+            <article class="offer-card">
+
+                <span class="offer-name">PREMIUM</span>
+
+                <h3>Site avancé</h3>
+
+                <div class="price">
+                    Sur devis
+                </div>
+
+                <p>
+                    Une solution complète pour les projets ambitieux.
+                </p>
+
+                <ul>
+                    <li>Pages selon les besoins</li>
+                    <li>Fonctionnalités avancées</li>
+                    <li>Design personnalisé</li>
+                    <li>Référencement SEO</li>
+                    <li>Solutions sur mesure</li>
+                    <li>Accompagnement technique</li>
+                </ul>
+
+                <a href="#contact" class="offer-button">
+                    Demander un devis
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COMPARATIF -->
+
+<section class="comparison section">
+
+    <div class="container">
+
+        <span class="section-label">COMPARATIF</span>
+
+        <h2>Comparez nos solutions</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Fonctionnalités</th>
+                        <th>Basique</th>
+                        <th>Normale</th>
+                        <th>Premium</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Design personnalisé</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+
+                    <tr>
+                        <td>Adaptation mobile</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+
+                    <tr>
+                        <td>Nombre de pages</td>
+                        <td>1</td>
+                        <td>5</td>
+                        <td>Sur mesure</td>
+                    </tr>
+
+                    <tr>
+                        <td>Formulaire de contact</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                        <td>✓</td>
+                    </tr>
+
+                    <tr>
+                        <td>Référencement SEO</td>
+                        <td>Base</td>
+                        <td>Avancé</td>
+                        <td>Avancé</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fonctionnalités avancées</td>
+                        <td>—</td>
+                        <td>Selon projet</td>
+                        <td>✓</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- METHODE -->
+
+<section class="method section" id="methode">
+
+    <div class="container">
+
+        <span class="section-label">NOTRE MÉTHODE</span>
+
+        <h2>Comment réalisons-nous votre projet ?</h2>
+
+        <div class="method-grid">
+
+            <article class="method-card">
+                <span>01</span>
+                <h3>Cahier des charges</h3>
+                <p>Analyse de vos besoins et définition des objectifs.</p>
+            </article>
+
+            <article class="method-card">
+                <span>02</span>
+                <h3>Maquettes</h3>
+                <p>Préparation de la structure et du design.</p>
+            </article>
+
+            <article class="method-card">
+                <span>03</span>
+                <h3>Conception</h3>
+                <p>Développement et intégration des contenus.</p>
+            </article>
+
+            <article class="method-card">
+                <span>04</span>
+                <h3>Tests</h3>
+                <p>Vérification du fonctionnement sur les appareils.</p>
+            </article>
+
+            <article class="method-card">
+                <span>05</span>
+                <h3>Mise en ligne</h3>
+                <p>Publication et configuration du site internet.</p>
+            </article>
+
+            <article class="method-card">
+                <span>06</span>
+                <h3>Accompagnement</h3>
+                <p>Assistance et conseils après la livraison.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- POURQUOI NOUS -->
+
+<section class="advantages section">
+
+    <div class="container">
+
+        <span class="section-label">POURQUOI NOUS CHOISIR ?</span>
+
+        <h2>Votre projet mérite une attention particulière</h2>
+
+        <div class="advantages-grid">
+
+            <article>
+                <h3>Design professionnel</h3>
+                <p>Des interfaces modernes et adaptées à votre image.</p>
+            </article>
+
+            <article>
+                <h3>Adaptation mobile</h3>
+                <p>Une expérience agréable sur ordinateur et téléphone.</p>
+            </article>
+
+            <article>
+                <h3>Solutions personnalisées</h3>
+                <p>Des fonctionnalités adaptées à vos besoins.</p>
+            </article>
+
+            <article>
+                <h3>Accompagnement</h3>
+                <p>Un suivi pour vous aider à faire évoluer votre projet.</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div class="contact-info">
+
+            <span class="section-label">CONTACT</span>
+
+            <h2>Parlons de votre projet</h2>
+
+            <p>
+                Vous avez une idée ou souhaitez créer votre site internet ?
+                Présentez-nous votre projet.
+            </p>
+
+            <div class="contact-details">
+
+                <p><strong>Agence :</strong> TINTO DIGITAL</p>
+
+                <p><strong>Localisation :</strong> Abidjan, Côte d'Ivoire</p>
+
+                <p><strong>Téléphone :</strong> +225 07 11 66 08 88</p>
+
+                <p><strong>WhatsApp :</strong> +225 05 05 18 60 71</p>
+
+                <p><strong>E-mail :</strong> tintomohamed29@gmail.com</p>
+
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" id="contactForm">
+
+            <h3>Demander un devis</h3>
+
+            <label for="nom">Nom et prénom *</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="entreprise">Entreprise</label>
+            <input type="text" id="entreprise" name="entreprise">
+
+            <label for="email">Adresse e-mail *</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telephone">Téléphone / WhatsApp *</label>
+            <input type="tel" id="telephone" name="telephone" required>
+
+            <label for="service">Service souhaité *</label>
+
+            <select id="service" name="service" required>
+                <option value="">Choisir un service</option>
+                <option>Site One Page</option>
+                <option>Site vitrine</option>
+                <option>Site e-commerce</option>
+                <option>Application web</option>
+                <option>Refonte de site</option>
+                <option>Maintenance web</option>
+            </select>
+
+            <label for="message">Décrivez votre projet *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Envoyer ma demande
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="faq section">
+
+    <div class="container">
+
+        <span class="section-label">FAQ</span>
+
+        <h2>Questions fréquentes</h2>
+
+        <div class="faq-list">
+
+            <details>
+                <summary>Combien coûte la création d'un site internet ?</summary>
+                <p>
+                    Le tarif dépend du type de site, du nombre de pages
+                    et des fonctionnalités demandées.
+                </p>
+            </details>
+
+            <details>
+                <summary>Combien de temps faut-il pour créer un site ?</summary>
+                <p>
+                    Le délai dépend de la complexité du projet et
+                    des fonctionnalités à développer.
+                </p>
+            </details>
+
+            <details>
+                <summary>Mon site sera-t-il adapté aux téléphones ?</summary>
+                <p>
+                    Oui. Nous prévoyons une adaptation aux ordinateurs,
+                    tablettes et smartphones.
+                </p>
+            </details>
+
+            <details>
+                <summary>Puis-je demander une modification ?</summary>
+                <p>
+                    Oui. Les modifications sont définies selon
+                    les besoins et les conditions du projet.
+                </p>
+            </details>
+
+            <details>
+                <summary>Travaillez-vous avec des entreprises à Abidjan ?</summary>
+                <p>
+                    Oui. TINTO DIGITAL est positionnée à Abidjan,
+                    en Côte d'Ivoire.
+                </p>
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <a href="#accueil" class="logo">
+                TINTO <span>DIGITAL</span>
+            </a>
+
+            <p>
+                Donnons vie à vos ambitions numériques.
+            </p>
+        </div>
+
+        <div>
+            <h3>Navigation</h3>
+            <a href="#agence">Notre agence</a>
+            <a href="#services">Nos services</a>
+            <a href="#offres">Nos offres</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h3>Nos services</h3>
+            <a href="#services">Sites internet</a>
+            <a href="#services">E-commerce</a>
+            <a href="#services">Applications web</a>
+            <a href="#services">Maintenance</a>
+        </div>
+
+        <div>
+            <h3>Nous contacter</h3>
+            <p>Abidjan, Côte d'Ivoire</p>
+            <p>+225 07 11 66 08 88</p>
+            <p>tintomohamed29@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 TINTO DIGITAL. Tous droits réservés.
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="js/script.js"></script>
+<a href="https://wa.me/2250505186071"
+   style="position:fixed; right:25px; bottom:25px; width:60px; height:60px; background:#25D366; color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 5px 18px rgba(0,0,0,.2); z-index:99999;"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contacter TINTO DIGITAL sur WhatsApp">
+
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 30l7.4-1.9c1.7.9 3.6 1.3 5.6 1.3 7.2 0 13-5.8 13-12.9C29 9.3 23.2 3 16 3zm0 24.2c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.4 1.1 1.2-4.3-.3-.5a10.6 10.6 0 0 1-1.6-5.7C5.5 10.4 10.2 5.7 16 5.7s10.5 4.7 10.5 10.5S21.8 27.2 16 27.2zm5.8-7.9c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1-1.1 2.5s1.1 2.9 1.3 3.1c.2.2 2.2 3.4 5.3 4.7 3.1 1.3 3.1.9 3.7.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/>
+    </svg>
+</a>
+</body>
+</html>
